@@ -1,6 +1,6 @@
 # HandleVault · `mediaDial`
 
-![HandleVault mediaDial Hero Banner](asset/mediadial.svg)
+![HandleVault mediaDial Hero Banner](assets/mediadial.svg)
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-b45309?style=for-the-badge&logo=github)](https://handlevault-official.github.io/mediaDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e?style=for-the-badge)](LICENSE)
